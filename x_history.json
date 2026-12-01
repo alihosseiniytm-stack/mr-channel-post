@@ -1,12 +1,5 @@
 [
  {
-  "key": "0x1f250df59a777d61cb8bd043c12970f3afe4f925:BTC:LONG",
-  "text": "🐋🐋 250 BTC ($14.8M) LONG opened at 40x\nEntry $59,262 · Whale · 100% win rate\n📊 Track record: No. 29 on the Radar Top 100 this month, +$9.2M profit · 100% win rate (56 trades)\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x1f250df59a777d61cb8bd043c12970f3afe4f925/\n#BTC #crypto",
-  "at": "2026-11-25T09:02:50.590Z",
-  "file": "x-img/202611250902-0-BTC.png",
-  "mode": "live"
- },
- {
   "key": "0x7fdafde5cfb5465924316eced2d3715494c517d1:BTC:LONG",
   "text": "🐋 100 BTC ($5.9M) LONG opened at 30x\nEntry $58,581 · Whale · 91% win rate\n📊 Track record: No. 8 on the Radar Top 100 this month, +$36.7M profit · 91% win rate (642 trades)\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x7fdafde5cfb5465924316eced2d3715494c517d1/\n#BTC #crypto",
   "at": "2026-11-25T13:13:20.329Z",
@@ -95,6 +88,13 @@
   "text": "🦈 762 ETH ($1.3M) SHORT opened at 15x\nEntry $1,652 · Whale · 72% win rate\n📊 Track record: No. 8 on the Radar Top 100 this month, +$27.2M profit · 72% win rate (921 trades)\n#ETH #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00/?src=x_whale",
   "at": "2026-11-30T14:11:01.915Z",
   "file": "x-img/202611301410-0-ETH.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xfc667adba8d4837586078f4fdcdc29804337ca06:ZEC:SHORT",
+  "text": "🦈 1521 ZEC ($1.3M) SHORT opened at 10x\nEntry $834.6 · Whale · 75% win rate\n📊 Track record: No. 35 on the Radar Top 100 this month, +$5.3M profit · 75% win rate (769 trades)\n#ZEC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc667adba8d4837586078f4fdcdc29804337ca06/?src=x_whale",
+  "at": "2026-12-01T03:52:21.595Z",
+  "file": "x-img/202612010351-0-ZEC.png",
   "mode": "live"
  }
 ]
