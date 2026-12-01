@@ -101,3 +101,13 @@ jobs:
           GOOGLE_APPLICATION_CREDENTIALS=$PWD/sa.json npx --yes firebase-tools@14 deploy --only hosting --project mr-mirror-two --non-interactive 2>&1 | tail -6 || true
           cd - >/dev/null && node firestore_sink.mjs ../fb/sa.json public/snap
           rm -f ../fb/sa.json
+      - name: kick d1-watchdog when its newest run is older than 15 min (T10-84; GitHub ran its */15 cron only every 2-13 h)
+        # LAST step on purpose (everything is already published) + continue-on-error + 1 min limit = it can never slow or break publishing.
+        # Rule + fail-open logic: kick_d1_watchdog.mjs (any API error = no kick). Stop: repo variable D1W_KICK=off. Plan B = the cron in d1-watchdog.yml.
+        if: ${{ !cancelled() && vars.D1W_KICK != 'off' }}
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          D1W_KICK: ${{ vars.D1W_KICK }}
+        run: node kick_d1_watchdog.mjs

@@ -1,0 +1,21 @@
+name: kick-test
+# T10-84: unit test of the d1-watchdog kick rule, only on pushes that touch it. No secrets.
+on:
+  push:
+    paths:
+      - static-snap/kick_d1_watchdog.mjs
+      - tests/test_kick_d1_watchdog.mjs
+      - .github/workflows/static-snap.yml
+      - .github/workflows/kick-test.yml
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tests/test_kick_d1_watchdog.mjs
