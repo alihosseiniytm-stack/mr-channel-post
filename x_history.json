@@ -1,12 +1,5 @@
 [
  {
-  "key": "0x7fdafde5cfb5465924316eced2d3715494c517d1:BTC:SHORT",
-  "text": "🦈 28.2 BTC ($1.7M) SHORT opened at 30x\nEntry $60,720 · Whale · 91% win rate\n📊 Track record: No. 6 on the Radar Top 100 this month, +$34.9M profit · 91% win rate (642 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x7fdafde5cfb5465924316eced2d3715494c517d1/?src=x_whale",
-  "at": "2026-11-26T02:21:10.422Z",
-  "file": "x-img/202611260220-0-BTC.png",
-  "mode": "live"
- },
- {
   "key": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00:BTC:SHORT",
   "text": "🦈 27.9 BTC ($1.7M) SHORT opened at 20x\nEntry $60,913 · Whale · 72% win rate\n📊 Track record: No. 10 on the Radar Top 100 this month, +$25.9M profit · 72% win rate (921 trades)\n#BTC #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00/?src=x_whale",
   "at": "2026-11-26T04:02:03.462Z",
@@ -95,6 +88,13 @@
   "text": "🦈 14,654 SOL ($1.1M) SHORT opened at 20x\nEntry $72.05 · Whale · 91% win rate\n📊 Track record: No. 7 on the Radar Top 100 this month, +$28.2M profit · 91% win rate (642 trades)\n#SOL #crypto\nFree chart, no drawing limit, big transfers marked on the candles.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x7fdafde5cfb5465924316eced2d3715494c517d1/?src=x_whale",
   "at": "2026-12-02T19:45:14.979Z",
   "file": "x-img/202612021944-0-SOL.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xfc667adba8d4837586078f4fdcdc29804337ca06:HYPE:SHORT",
+  "text": "🦈 15,044 HYPE ($1.0M) SHORT opened at 5x\nEntry $67.24 · Whale · 75% win rate\n📊 Track record: No. 26 on the Radar Top 100 this month, +$7.4M profit · 75% win rate (769 trades)\n#HYPE #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc667adba8d4837586078f4fdcdc29804337ca06/?src=x_whale",
+  "at": "2026-12-02T21:32:01.308Z",
+  "file": "x-img/202612022131-0-HYPE.png",
   "mode": "live"
  }
 ]
