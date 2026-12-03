@@ -1,12 +1,5 @@
 [
  {
-  "key": "0xf382f419448b471da26225c4f849bb240be5578c:HYPE:LONG",
-  "text": "🦈 21,539 HYPE ($1.4M) LONG opened at 10x\nEntry $66.24 · Whale · 81% win rate\n📊 Track record: No. 94 on the Radar Top 100 this month, +$2.3M profit · 81% win rate (16 trades)\n#HYPE #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xf382f419448b471da26225c4f849bb240be5578c/?src=x_whale",
-  "at": "2026-11-27T07:01:17.276Z",
-  "file": "x-img/202611270700-0-HYPE.png",
-  "mode": "live"
- },
- {
   "key": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d:BTC:SHORT",
   "text": "🦈 22.1 BTC ($1.4M) SHORT opened at 25x\nEntry $61,620 · Whale · 67% win rate\n📊 Track record: No. 9 on the Radar Top 100 this month, +$30.9M profit · 67% win rate (728 trades)\n#BTC #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d/?src=x_whale",
   "at": "2026-11-27T13:03:53.061Z",
@@ -95,6 +88,13 @@
   "text": "🐋🐋 235 BTC ($12.4M) SHORT opened at 40x\nEntry $52,564 · Whale · 66% win rate\n📊 Track record: No. 15 on the Radar Top 100 this month, +$15.5M profit · 66% win rate (29 trades)\n#BTC #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae/?src=x_whale",
   "at": "2026-12-03T14:42:15.445Z",
   "file": "x-img/202612031441-0-BTC.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00:BTC:SHORT",
+  "text": "🐋🐋 270 BTC ($14.4M) SHORT opened at 20x\nEntry $53,572 · Whale · 72% win rate\n📊 Track record: No. 9 on the Radar Top 100 this month, +$23.7M profit · 72% win rate (921 trades)\n#BTC #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00/?src=x_whale",
+  "at": "2026-12-03T16:22:43.832Z",
+  "file": "x-img/202612031622-0-BTC.png",
   "mode": "live"
  }
 ]
