@@ -1,12 +1,5 @@
 [
  {
-  "key": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00:BTC:LONG",
-  "text": "🐳 50.9 BTC ($3.1M) LONG opened at 20x\nEntry $60,639 · Whale · 72% win rate\n📊 Track record: No. 10 on the Radar Top 100 this month, +$27.1M profit · 72% win rate (921 trades)\n#BTC #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00/?src=x_whale",
-  "at": "2026-11-26T16:23:15.869Z",
-  "file": "x-img/202611261622-0-BTC.png",
-  "mode": "live"
- },
- {
   "key": "0x06a745f3ad5a71bd3ad65b4103c0ac210b581c75:ZEC:SHORT",
   "text": "🦈 1992 ZEC ($1.5M) SHORT opened at 10x\nEntry $752.1 · Whale · 100% win rate\n📊 Track record: No. 65 on the Radar Top 100 this month, +$3.6M profit · 100% win rate (62 trades)\n#ZEC #crypto\nCharts show the price. Ours also shows who moved it.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x06a745f3ad5a71bd3ad65b4103c0ac210b581c75/?src=x_whale",
   "at": "2026-11-27T03:42:05.206Z",
@@ -95,6 +88,13 @@
   "text": "🐋 4783 ETH ($7.6M) SHORT opened at 25x\nEntry $1,582 · Whale · 73% win rate\n📊 Track record: No. 65 on the Radar Top 100 this month, +$2.9M profit · 73% win rate (94 trades)\n#ETH #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5/?src=x_whale",
   "at": "2026-12-03T07:02:25.211Z",
   "file": "x-img/202612030701-0-ETH.png",
+  "mode": "live"
+ },
+ {
+  "key": "0x7fdafde5cfb5465924316eced2d3715494c517d1:BTC:SHORT",
+  "text": "🦈 28.6 BTC ($1.5M) SHORT opened at 30x\nEntry $52,945 · Whale · 91% win rate\n📊 Track record: No. 6 on the Radar Top 100 this month, +$36.8M profit · 91% win rate (642 trades)\n#BTC #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x7fdafde5cfb5465924316eced2d3715494c517d1/?src=x_whale",
+  "at": "2026-12-03T13:01:41.157Z",
+  "file": "x-img/202612031301-0-BTC.png",
   "mode": "live"
  }
 ]
