@@ -142,6 +142,17 @@
    "amt": "50,000,000 #USDT ($50.0M)",
    "dir": "between wallets",
    "after": null
+  },
+  {
+   "id": "btc:ee68dd91032925268dd69a5ab78ff4ec0dca76f9821f96dbb2a42ca10ed32fd3:0",
+   "cc": "BTC",
+   "coin": "BTC",
+   "t": 1796258143000,
+   "at": "2026-12-03T02:12:11.693Z",
+   "p0": 59549.59,
+   "amt": "475 #BTC ($28.2M)",
+   "dir": "onto an exchange",
+   "after": null
   }
  ],
  "marks": [
