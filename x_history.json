@@ -1,12 +1,5 @@
 [
  {
-  "key": "0xfc667adba8d4837586078f4fdcdc29804337ca06:ZEC:SHORT",
-  "text": "🦈 1521 ZEC ($1.3M) SHORT opened at 10x\nEntry $834.6 · Whale · 75% win rate\n📊 Track record: No. 35 on the Radar Top 100 this month, +$5.3M profit · 75% win rate (769 trades)\n#ZEC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc667adba8d4837586078f4fdcdc29804337ca06/?src=x_whale",
-  "at": "2026-12-01T03:52:21.595Z",
-  "file": "x-img/202612010351-0-ZEC.png",
-  "mode": "live"
- },
- {
   "key": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5:BTC:SHORT",
   "text": "🐋 95.0 BTC ($5.7M) SHORT opened at 25x\nEntry $59,551 · Whale · 73% win rate\n📊 Track record: No. 73 on the Radar Top 100 this month, +$2.5M profit · 73% win rate (94 trades)\n#BTC #crypto\nFree chart, no drawing limit, big transfers marked on the candles.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5/?src=x_whale",
   "at": "2026-12-02T00:21:28.704Z",
@@ -95,6 +88,13 @@
   "text": "🐋 128 BTC ($5.8M) SHORT opened at 40x\nEntry $45,147 · Whale · 100% win rate\n📊 Track record: No. 26 on the Radar Top 100 this month, +$10.3M profit · 100% win rate (430 trades)\n#BTC #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfb1898bb5955fdd11704e397104c6a0e0725eb17/?src=x_whale",
   "at": "2026-12-05T00:11:23.234Z",
   "file": "x-img/202612050010-0-BTC.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xfc667adba8d4837586078f4fdcdc29804337ca06:BTC:SHORT",
+  "text": "🐳 49.1 BTC ($2.2M) SHORT opened at 20x\nEntry $44,039 · Whale · 75% win rate\n📊 Track record: No. 18 on the Radar Top 100 this month, +$17.2M profit · 75% win rate (769 trades)\n#BTC #crypto\nCharts show the price. Ours also shows who moved it.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc667adba8d4837586078f4fdcdc29804337ca06/?src=x_whale",
+  "at": "2026-12-05T03:43:26.508Z",
+  "file": "x-img/202612050343-0-BTC.png",
   "mode": "live"
  }
 ]
