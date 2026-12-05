@@ -1,12 +1,5 @@
 [
  {
-  "key": "0xfc667adba8d4837586078f4fdcdc29804337ca06:HYPE:SHORT",
-  "text": "🦈 15,044 HYPE ($1.0M) SHORT opened at 5x\nEntry $67.24 · Whale · 75% win rate\n📊 Track record: No. 26 on the Radar Top 100 this month, +$7.4M profit · 75% win rate (769 trades)\n#HYPE #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc667adba8d4837586078f4fdcdc29804337ca06/?src=x_whale",
-  "at": "2026-12-02T21:32:01.308Z",
-  "file": "x-img/202612022131-0-HYPE.png",
-  "mode": "live"
- },
- {
   "key": "0xdc519874071cca5457fdf8b3c31760ac1ca16ef7:BTC:SHORT",
   "text": "🐋🐋 250 BTC ($14.7M) SHORT opened at 30x\nEntry $58,965 · Whale · 71% win rate\n📊 Track record: No. 89 on the Radar Top 100 this month, +$2.0M profit · 71% win rate (14 trades)\n#BTC #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xdc519874071cca5457fdf8b3c31760ac1ca16ef7/?src=x_whale",
   "at": "2026-12-03T00:13:59.880Z",
@@ -95,6 +88,13 @@
   "text": "🐳 2124 ETH ($2.9M) SHORT opened at 20x\nEntry $1,368 · Whale · 96% win rate\n📊 Track record: No. 56 on the Radar Top 100 this month, +$5.2M profit · 96% win rate (26 trades)\n#ETH #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6/?src=x_whale",
   "at": "2026-12-05T13:12:59.754Z",
   "file": "x-img/202612051312-0-ETH.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00:ETH:SHORT",
+  "text": "🦈 816 ETH ($1.1M) SHORT opened at 15x\nEntry $1,359 · Whale · 72% win rate\n📊 Track record: No. 9 on the Radar Top 100 this month, +$41.1M profit · 72% win rate (921 trades)\n#ETH #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00/?src=x_whale",
+  "at": "2026-12-05T19:22:07.898Z",
+  "file": "x-img/202612051921-0-ETH.png",
   "mode": "live"
  }
 ]
