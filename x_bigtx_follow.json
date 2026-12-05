@@ -185,7 +185,7 @@
    "p0": 52409.014,
    "amt": "931 #BTC ($48.5M)",
    "dir": "onto an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "btc:da3f01c96eae9ec46b548055ca65e5e0695687be2b5d2970eeb1a9e9d53dd7ed:0",
