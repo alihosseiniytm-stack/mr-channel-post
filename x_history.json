@@ -1,12 +1,5 @@
 [
  {
-  "key": "0x7fdafde5cfb5465924316eced2d3715494c517d1:SOL:SHORT",
-  "text": "🦈 14,654 SOL ($1.1M) SHORT opened at 20x\nEntry $72.05 · Whale · 91% win rate\n📊 Track record: No. 7 on the Radar Top 100 this month, +$28.2M profit · 91% win rate (642 trades)\n#SOL #crypto\nFree chart, no drawing limit, big transfers marked on the candles.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x7fdafde5cfb5465924316eced2d3715494c517d1/?src=x_whale",
-  "at": "2026-12-02T19:45:14.979Z",
-  "file": "x-img/202612021944-0-SOL.png",
-  "mode": "live"
- },
- {
   "key": "0xfc667adba8d4837586078f4fdcdc29804337ca06:HYPE:SHORT",
   "text": "🦈 15,044 HYPE ($1.0M) SHORT opened at 5x\nEntry $67.24 · Whale · 75% win rate\n📊 Track record: No. 26 on the Radar Top 100 this month, +$7.4M profit · 75% win rate (769 trades)\n#HYPE #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc667adba8d4837586078f4fdcdc29804337ca06/?src=x_whale",
   "at": "2026-12-02T21:32:01.308Z",
@@ -95,6 +88,13 @@
   "text": "🐋 149 BTC ($6.7M) SHORT opened at 20x\nEntry $45,000 · Whale · 96% win rate\n📊 Track record: No. 49 on the Radar Top 100 this month, +$5.8M profit · 96% win rate (298 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x9aa589355bf745db9784c8ef3c646360f11b58af/?src=x_whale",
   "at": "2026-12-05T08:52:30.942Z",
   "file": "x-img/202612050852-0-BTC.png",
+  "mode": "live"
+ },
+ {
+  "key": "0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6:ETH:SHORT",
+  "text": "🐳 2124 ETH ($2.9M) SHORT opened at 20x\nEntry $1,368 · Whale · 96% win rate\n📊 Track record: No. 56 on the Radar Top 100 this month, +$5.2M profit · 96% win rate (26 trades)\n#ETH #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6/?src=x_whale",
+  "at": "2026-12-05T13:12:59.754Z",
+  "file": "x-img/202612051312-0-ETH.png",
   "mode": "live"
  }
 ]
