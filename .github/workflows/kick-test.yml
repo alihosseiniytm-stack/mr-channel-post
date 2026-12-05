@@ -1,10 +1,12 @@
 name: kick-test
-# T10-84: unit test of the d1-watchdog kick rule, only on pushes that touch it. No secrets.
+# T10-84 / T10-86: unit tests of the d1-watchdog and hl-whales kick rules, only on pushes that touch them. No secrets.
 on:
   push:
     paths:
       - static-snap/kick_d1_watchdog.mjs
       - tests/test_kick_d1_watchdog.mjs
+      - static-snap/kick_hl_whales.mjs
+      - tests/test_kick_hl_whales.mjs
       - .github/workflows/static-snap.yml
       - .github/workflows/kick-test.yml
 permissions:
@@ -19,3 +21,4 @@ jobs:
         with:
           node-version: 20
       - run: node tests/test_kick_d1_watchdog.mjs
+      - run: node tests/test_kick_hl_whales.mjs
