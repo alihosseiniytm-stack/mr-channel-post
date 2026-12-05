@@ -1,12 +1,5 @@
 [
  {
-  "key": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00:ETH:SHORT",
-  "text": "🦈 762 ETH ($1.3M) SHORT opened at 15x\nEntry $1,652 · Whale · 72% win rate\n📊 Track record: No. 8 on the Radar Top 100 this month, +$27.2M profit · 72% win rate (921 trades)\n#ETH #crypto\nWhale entries and liquidation levels on one free chart.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00/?src=x_whale",
-  "at": "2026-11-30T14:11:01.915Z",
-  "file": "x-img/202611301410-0-ETH.png",
-  "mode": "live"
- },
- {
   "key": "0xfc667adba8d4837586078f4fdcdc29804337ca06:ZEC:SHORT",
   "text": "🦈 1521 ZEC ($1.3M) SHORT opened at 10x\nEntry $834.6 · Whale · 75% win rate\n📊 Track record: No. 35 on the Radar Top 100 this month, +$5.3M profit · 75% win rate (769 trades)\n#ZEC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc667adba8d4837586078f4fdcdc29804337ca06/?src=x_whale",
   "at": "2026-12-01T03:52:21.595Z",
@@ -95,6 +88,13 @@
   "text": "🐋 150 BTC ($7.2M) LONG opened at 40x\nEntry $48,200 · Whale · 96% win rate\n📊 Track record: No. 78 on the Radar Top 100 this month, +$2.7M profit · 96% win rate (25 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x007d76eec0ba411ce873a8819df50dd443d967a0/?src=x_whale",
   "at": "2026-12-04T21:11:48.228Z",
   "file": "x-img/202612042111-0-BTC.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17:BTC:SHORT",
+  "text": "🐋 128 BTC ($5.8M) SHORT opened at 40x\nEntry $45,147 · Whale · 100% win rate\n📊 Track record: No. 26 on the Radar Top 100 this month, +$10.3M profit · 100% win rate (430 trades)\n#BTC #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfb1898bb5955fdd11704e397104c6a0e0725eb17/?src=x_whale",
+  "at": "2026-12-05T00:11:23.234Z",
+  "file": "x-img/202612050010-0-BTC.png",
   "mode": "live"
  }
 ]
