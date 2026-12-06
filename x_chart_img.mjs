@@ -4,7 +4,13 @@
 // changes the X images change with it (no second chart design). Plan B tokens = the last known values below.
 // Why not a screenshot of /en/chart/? Tested 2026-11-25 (headless, 1200x675): it works but carries the toolbar/drawing bar/sign-in UI and
 // no API to place OUR marker on a candle; a render from the same JSON + same tokens gives a clean 1200x675 card (brief plan C).
+import fs from "node:fs";
 import { chromium } from "playwright-core";
+let LOGO_DATA = "";
+try {
+  const lp = "C:/Users/aliho/Downloads/crypto-site-deploy/icons/icon-192.png";
+  if (fs.existsSync(lp)) LOGO_DATA = "data:image/png;base64," + fs.readFileSync(lp).toString("base64");
+} catch {}
 
 export const DEF_TOK = { bg: "#070b0f", panel: "#0d151b", panel2: "#121e26", border: "#1c2e38", accent: "#35e6b8", ink: "#eaf6f2", inkDim: "#7fa39a", up: "#35e6b8", down: "#ff5470", src: "default" };
 const VARS = { "--bg": "bg", "--panel": "panel", "--panel-2": "panel2", "--border": "border", "--accent": "accent", "--ink": "ink", "--ink-dim": "inkDim", "--up": "up", "--down": "down" };
@@ -39,7 +45,7 @@ export const px = (n) => (n >= 1000 ? Math.round(n).toLocaleString("en-US") : n 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 export const candleAt = (candles, t) => candles.filter((c) => c.t <= t).at(-1) || null;
 
-// opt: { candles, tok, W, H, lines:[{p, label, color, dash}], marks:[{t, dir:"up"|"down", color, label}], bars:[{t, v}] (sub pane, +v up colour), badge:{text, sub, color} }
+// opt: { candles, tok, W, H, lines:[{p, label, color, dash}], band:{from, to, color}, marks:[{t, dir:"up"|"down", color, label}], bars:[{t, v}] (sub pane, +v up colour), badge:{text, sub, color} }
 export function chartSvg(opt) {
   const { candles, tok = DEF_TOK, W = 1100, lines = [], marks = [], bars = null, badge = null } = opt;
   const H = (opt.H || 360) - (bars ? 80 : 0);
@@ -50,6 +56,13 @@ export function chartSvg(opt) {
   const X = (t) => ((t - t0) / (t1 - t0)) * CW, Y = (p) => H - ((p - y0) / (y1 - y0)) * H, w = Math.max(2, CW / candles.length - 2);
   const grid = [0, 1, 2, 3].map((i) => { const p = y0 + ((y1 - y0) * i) / 3, y = Y(p); const hide = lines.some((l) => Math.abs(Y(l.p) - y) < 22);
     return `<line x1="0" x2="${AX}" y1="${y}" y2="${y}" stroke="${tok.border}"/>${hide ? "" : `<text x="${AX + 10}" y="${y + 7}" fill="${tok.inkDim}" font-size="20">${px(p)}</text>`}`; }).join("");
+  // Translucent shaded PnL band between Entry price and Current price (owner 2026-12-06: clear exchange-style entry-to-now zone)
+  const entryL = lines.find((l) => /entry/i.test(String(l.label || "")));
+  const curPx = candles.at(-1)?.c;
+  const bandCfg = opt.band || (entryL && isFinite(curPx) ? { from: entryL.p, to: curPx, color: entryL.color || tok.up } : null);
+  const bandSvg = bandCfg && isFinite(bandCfg.from) && isFinite(bandCfg.to)
+    ? `<rect x="0" y="${Math.min(Y(bandCfg.from), Y(bandCfg.to))}" width="${AX}" height="${Math.max(2, Math.abs(Y(bandCfg.from) - Y(bandCfg.to)))}" fill="${bandCfg.color}" opacity="0.14"/>`
+    : "";
   const body = candles.map((c) => { const col = c.c >= c.o ? tok.up : tok.down, x = X(c.t) + w / 2;
     return `<line x1="${x}" x2="${x}" y1="${Y(c.h)}" y2="${Y(c.l)}" stroke="${col}" stroke-width="1.5"/><rect x="${x - w / 2}" y="${Math.min(Y(c.o), Y(c.c))}" width="${w}" height="${Math.max(1.5, Math.abs(Y(c.o) - Y(c.c)))}" fill="${col}"/>`; }).join("");
   // horizontal level lines + their right-axis labels (kept >= 34 px apart)
@@ -67,7 +80,7 @@ export function chartSvg(opt) {
       return `<rect x="${X(c.t)}" y="${b.v >= 0 ? base - h : base}" width="${w}" height="${Math.max(1, h)}" fill="${b.v >= 0 ? tok.up : tok.down}"/>`; }).join(""); }
   const bg = badge ? (() => { const bx = CW + 14, bw = AX - CW - 28, by = H / 2; return `<rect x="${bx}" y="${by - 34}" width="${bw}" height="68" rx="10" fill="${badge.color}"/><text x="${bx + bw / 2}" y="${by + 2}" text-anchor="middle" fill="${tok.bg}" font-size="28" font-weight="800">${esc(badge.text)}</text><text x="${bx + bw / 2}" y="${by + 25}" text-anchor="middle" fill="${tok.bg}" font-size="16" font-weight="600">${esc(badge.sub || "")}</text>`; })() : "";
   const TH = H + (bars ? 80 : 0);
-  return `<svg width="${W}" height="${TH + 24}" viewBox="0 -12 ${W} ${TH + 24}">${grid}${body}${lv}${mk}${sub}${bg}</svg>`;
+  return `<svg width="${W}" height="${TH + 24}" viewBox="0 -12 ${W} ${TH + 24}">${grid}${bandSvg}${body}${lv}${mk}${sub}${bg}</svg>`;
 }
 
 // the one card frame: brand line + date, title, up to 4 number tiles, the chart, footer (coin/tf left, site right)
@@ -80,7 +93,7 @@ h1{font-size:46px;margin:10px 0 4px;white-space:nowrap;overflow:hidden;text-over
 .n span{display:block;font-size:17px;color:${tok.inkDim}}.n b{font-size:30px;white-space:nowrap}
 .wm{position:absolute;left:0;right:0;top:390px;text-align:center;font-size:64px;font-weight:800;color:${tok.ink};opacity:.05}
 .foot{position:absolute;bottom:12px;left:50px;right:50px;display:flex;justify-content:space-between;color:${tok.inkDim};font-size:18px}</style></head><body>
-<div class="top"><div class="brand">🐋 MarketRadar Whale</div><div class="dt">${esc(when)}</div></div>
+<div class="top"><div class="brand" style="display:flex;align-items:center;gap:10px">${LOGO_DATA ? `<img src="${LOGO_DATA}" width="32" height="32" style="border-radius:50%">` : "🐋"}<span>MarketRadar Whale</span></div><div class="dt">${esc(when)}</div></div>
 <h1>${title}</h1>
 ${nums.length ? `<div class="nums">${nums.map(([k, v]) => `<div class="n"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>` : ""}
 <div class="wm">MarketRadar Whale</div>

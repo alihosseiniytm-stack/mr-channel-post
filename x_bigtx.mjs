@@ -24,6 +24,15 @@ const RAW = "https://raw.githubusercontent.com/alihosseiniytm-stack/mr-channel-p
 const load = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : d);
 
 export const PER_DAY = 2;
+export const BREAKING_EXTRA = 2;
+export const BREAKING_MIN = { BTC: 100e6, WBTC: 100e6, CBBTC: 100e6, ETH: 50e6, WETH: 50e6, SOL: 20e6, WSOL: 20e6, XRP: 20e6, BNB: 20e6, WBNB: 20e6 };
+export function isBreakingMove(x) {
+  if (!x || x.internal || !["exchange_out", "exchange_in"].includes(x.kind)) return false;
+  const c = String(x.coin || "").toUpperCase();
+  if (STABLE.has(c)) return x.kind === "exchange_in" && x.usd >= 100e6;
+  const thr = BREAKING_MIN[c] || 10e6;
+  return x.usd >= thr;
+}
 // T30-31 (2026-11-12): network name = the feed item field "net" (all chains), fallback to the old map; unknown network = item never posted (never "Tron").
 export const NET = { eth: "Ethereum", tron: "Tron", bsc: "BNB Chain", arb: "Arbitrum", base: "Base", btc: "Bitcoin", xrp: "XRP Ledger", ton: "TON", sol: "Solana" };
 export const netOf = (x) => (x && typeof x.net === "string" && x.net.trim()) || NET[x && x.chain] || null;
@@ -42,10 +51,12 @@ export function tierOf(x) {
 }
 export function xPick(items, posted, now, min = MIN) {
   const done = new Set(posted || []), day = "d:" + new Date(now).toISOString().slice(0, 10);
-  if ((posted || []).filter((p) => p === day).length >= PER_DAY) return null;
+  const todayN = (posted || []).filter((p) => p === day).length;
+  if (todayN >= PER_DAY + BREAKING_EXTRA) return null;
   const rt = new Set(); for (const x of items) for (const y of items) if (x !== y && x.tx === y.tx && x.from === y.to && x.to === y.from) rt.add(x.id);
-  return items.filter((x) => x.usd >= min && now - x.t <= 2 * 3600e3 && !done.has(x.id) && !x.internal && !rt.has(x.id) && !!netOf(x) && ok2(x) && tierOf(x) != null)
-    .sort((a, b) => tierOf(a) - tierOf(b) || b.usd - a.usd)[0] || null;
+  const pool = items.filter((x) => (x.usd >= min || isBreakingMove(x)) && now - x.t <= 2 * 3600e3 && !done.has(x.id) && !x.internal && !rt.has(x.id) && !!netOf(x) && ok2(x) && tierOf(x) != null);
+  const elig = todayN >= PER_DAY ? pool.filter(isBreakingMove) : pool;
+  return elig.sort((a, b) => (isBreakingMove(b) ? 1 : 0) - (isBreakingMove(a) ? 1 : 0) || tierOf(a) - tierOf(b) || b.usd - a.usd)[0] || null;
 }
 const fmtUsd = (n) => "$" + (n >= 1e9 ? (n / 1e9).toFixed(2) + "B" : (n / 1e6).toFixed(n >= 1e8 ? 0 : 1) + "M");
 const SIDE = { exchange_in: ["an unknown wallet", "an exchange wallet"], exchange_out: ["an exchange wallet", "an unknown wallet"], exchange_move: ["an exchange wallet", "another exchange wallet"], treasury: ["the issuer treasury", "a wallet"], wallet: ["an unknown wallet", "an unknown wallet"] };
