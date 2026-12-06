@@ -219,6 +219,17 @@
    "amt": "495 #BTC ($21.6M)",
    "dir": "off an exchange",
    "after": null
+  },
+  {
+   "id": "eth:0x9cd91b20f7c7412c23d9f315ba6336c98f47f009d78e9178a9ae7e5309316eac:n",
+   "cc": "ETH",
+   "coin": "ETH",
+   "t": 1796517971000,
+   "at": "2026-12-06T02:12:34.962Z",
+   "p0": 1357.4442,
+   "amt": "30,000 #ETH ($40.1M)",
+   "dir": "off an exchange",
+   "after": null
   }
  ],
  "marks": [
