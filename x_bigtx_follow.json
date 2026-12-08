@@ -252,6 +252,17 @@
    "amt": "90,000,000 #USDT ($90.0M)",
    "dir": "onto an exchange",
    "after": null
+  },
+  {
+   "id": "eth:0x7441c386a44a203213ca883502ac9eeb144eea40d33d05ae4f02a28b3b6de60d:n",
+   "cc": "ETH",
+   "coin": "ETH",
+   "t": 1796687651000,
+   "at": "2026-12-08T00:03:21.055Z",
+   "p0": 1443.5656,
+   "amt": "21,200 #ETH ($30.7M)",
+   "dir": "onto an exchange",
+   "after": null
   }
  ],
  "marks": [
