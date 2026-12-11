@@ -329,6 +329,17 @@
    "amt": "516 #BTC ($24.3M)",
    "dir": "onto an exchange",
    "after": null
+  },
+  {
+   "id": "tron:0x24b35aa2201523d4fa241a84c6054e3441605bcf78284d7f528f23f54bd670eb:30",
+   "cc": "BTC",
+   "coin": "USDT",
+   "t": 1796951592000,
+   "at": "2026-12-11T02:01:23.043Z",
+   "p0": 47242.901,
+   "amt": "35,731,330 #USDT ($35.7M)",
+   "dir": "onto an exchange",
+   "after": null
   }
  ],
  "marks": [
