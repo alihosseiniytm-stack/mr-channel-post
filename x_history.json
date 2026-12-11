@@ -1,12 +1,5 @@
 [
  {
-  "key": "0x007d76eec0ba411ce873a8819df50dd443d967a0:BTC:LONG",
-  "text": "🐋 150 BTC ($7.2M) LONG opened at 40x\nEntry $48,200 · Whale · 96% win rate\n📊 Track record: No. 78 on the Radar Top 100 this month, +$2.7M profit · 96% win rate (25 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x007d76eec0ba411ce873a8819df50dd443d967a0/?src=x_whale",
-  "at": "2026-12-04T21:11:48.228Z",
-  "file": "x-img/202612042111-0-BTC.png",
-  "mode": "live"
- },
- {
   "key": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17:BTC:SHORT",
   "text": "🐋 128 BTC ($5.8M) SHORT opened at 40x\nEntry $45,147 · Whale · 100% win rate\n📊 Track record: No. 26 on the Radar Top 100 this month, +$10.3M profit · 100% win rate (430 trades)\n#BTC #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfb1898bb5955fdd11704e397104c6a0e0725eb17/?src=x_whale",
   "at": "2026-12-05T00:11:23.234Z",
@@ -95,6 +88,13 @@
   "text": "🐋 167 BTC ($7.8M) LONG opened at 40x\nEntry $46,570 · Whale · 74% win rate\n📊 Track record: No. 86 on the Radar Top 100 this month, +$2.3M profit · 74% win rate (61 trades)\n#BTC #crypto\nCharts show the price. Ours also shows who moved it.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x888e000c78b8f1aada5b3c99f880794907b76d77/?src=x_whale",
   "at": "2026-12-11T03:41:47.935Z",
   "file": "x-img/202612110341-0-BTC.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d:BTC:SHORT",
+  "text": "🦈 34.7 BTC ($1.6M) SHORT opened at 25x\nEntry $46,631 · Whale · 67% win rate\n📊 Track record: No. 9 on the Radar Top 100 this month, +$25.7M profit · 67% win rate (728 trades)\n#BTC #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d/?src=x_whale",
+  "at": "2026-12-11T21:12:29.126Z",
+  "file": "x-img/202612112112-0-BTC.png",
   "mode": "live"
  }
 ]
