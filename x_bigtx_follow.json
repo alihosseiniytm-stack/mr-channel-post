@@ -306,7 +306,7 @@
    "p0": 50376.523,
    "amt": "1,738 #BTC ($87.5M)",
    "dir": "off an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "eth:0xd025baeeaeaf8458b714bdaf52f986cf4978954ed0a2691ec31959dda05d36fb:1",
