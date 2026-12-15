@@ -1,12 +1,5 @@
 [
  {
-  "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af:BTC:SHORT",
-  "text": "🐋 149 BTC ($6.7M) SHORT opened at 20x\nEntry $45,000 · Whale · 96% win rate\n📊 Track record: No. 49 on the Radar Top 100 this month, +$5.8M profit · 96% win rate (298 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x9aa589355bf745db9784c8ef3c646360f11b58af/?src=x_whale",
-  "at": "2026-12-05T08:52:30.942Z",
-  "file": "x-img/202612050852-0-BTC.png",
-  "mode": "live"
- },
- {
   "key": "0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6:ETH:SHORT",
   "text": "🐳 2124 ETH ($2.9M) SHORT opened at 20x\nEntry $1,368 · Whale · 96% win rate\n📊 Track record: No. 56 on the Radar Top 100 this month, +$5.2M profit · 96% win rate (26 trades)\n#ETH #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6/?src=x_whale",
   "at": "2026-12-05T13:12:59.754Z",
@@ -95,6 +88,13 @@
   "text": "🐳 100.0 BTC ($4.6M) SHORT opened at 20x\nEntry $45,610 · Whale · 82% win rate\n📊 Track record: No. 38 on the Radar Top 100 this month, +$4.4M profit · 82% win rate (11 trades)\n#BTC #crypto\nCharts show the price. Ours also shows who moved it.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x519c721de735f7c9e6146d167852e60d60496a47/?src=x_whale",
   "at": "2026-12-15T02:11:49.672Z",
   "file": "x-img/202612150211-0-BTC.png",
+  "mode": "live"
+ },
+ {
+  "key": "0x039bb8043e44f5d3f34bca1e927869d59e6fc61d:BTC:SHORT",
+  "text": "🐳 95.3 BTC ($4.3M) SHORT opened at 20x\nEntry $45,367 · Whale · 70% win rate\n📊 Track record: No. 71 on the Radar Top 100 this month, +$2.1M profit · 70% win rate (66 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x039bb8043e44f5d3f34bca1e927869d59e6fc61d/?src=x_whale",
+  "at": "2026-12-15T03:51:43.460Z",
+  "file": "x-img/202612150351-0-BTC.png",
   "mode": "live"
  }
 ]
