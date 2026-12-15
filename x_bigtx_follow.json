@@ -394,7 +394,7 @@
    "p0": 47696.248,
    "amt": "26,800,000 #USDC ($26.8M)",
    "dir": "off an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "eth:0x770b1a4e44eb254d1034698c894a5f7d15278be528d7f5b4ce3f2ab4ffec7d6d:1155",
