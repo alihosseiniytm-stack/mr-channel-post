@@ -1,12 +1,5 @@
 [
  {
-  "key": "0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6:ETH:SHORT",
-  "text": "🐳 2124 ETH ($2.9M) SHORT opened at 20x\nEntry $1,368 · Whale · 96% win rate\n📊 Track record: No. 56 on the Radar Top 100 this month, +$5.2M profit · 96% win rate (26 trades)\n#ETH #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6/?src=x_whale",
-  "at": "2026-12-05T13:12:59.754Z",
-  "file": "x-img/202612051312-0-ETH.png",
-  "mode": "live"
- },
- {
   "key": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00:ETH:SHORT",
   "text": "🦈 816 ETH ($1.1M) SHORT opened at 15x\nEntry $1,359 · Whale · 72% win rate\n📊 Track record: No. 9 on the Radar Top 100 this month, +$41.1M profit · 72% win rate (921 trades)\n#ETH #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00/?src=x_whale",
   "at": "2026-12-05T19:22:07.898Z",
@@ -95,6 +88,13 @@
   "text": "🐳 95.3 BTC ($4.3M) SHORT opened at 20x\nEntry $45,367 · Whale · 70% win rate\n📊 Track record: No. 71 on the Radar Top 100 this month, +$2.1M profit · 70% win rate (66 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x039bb8043e44f5d3f34bca1e927869d59e6fc61d/?src=x_whale",
   "at": "2026-12-15T03:51:43.460Z",
   "file": "x-img/202612150351-0-BTC.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xaeaab54bbf65bfd6efed7d2eb68372298e3c2416:BTC:LONG",
+  "text": "🐋🐋 700 BTC ($30.8M) LONG opened at 40x\nEntry $44,017 · Whale · 100% win rate\n📊 Track record: No. 20 on the Radar Top 100 this month, +$7.1M profit · 100% win rate (28 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xaeaab54bbf65bfd6efed7d2eb68372298e3c2416/?src=x_whale",
+  "at": "2026-12-15T07:11:45.971Z",
+  "file": "x-img/202612150711-0-BTC.png",
   "mode": "live"
  }
 ]
