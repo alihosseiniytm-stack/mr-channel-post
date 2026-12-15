@@ -405,7 +405,7 @@
    "p0": 47214.509,
    "amt": "33,260,290 #USDC ($33.3M)",
    "dir": "onto an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "eth:0x92b963acc558156a4a7063269b565854c3a81731cea5b8355ba6c49f7c0ee336:77",
