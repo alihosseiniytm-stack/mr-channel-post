@@ -1,12 +1,5 @@
 [
  {
-  "key": "0x007d76eec0ba411ce873a8819df50dd443d967a0:BTC:SHORT",
-  "text": "🐋🐋 286 BTC ($13.2M) SHORT opened at 40x\nEntry $46,161 · Whale · 96% win rate\n📊 Track record: No. 98 on the Radar Top 100 this month, +$2.0M profit · 96% win rate (25 trades)\n#BTC #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x007d76eec0ba411ce873a8819df50dd443d967a0/?src=x_whale",
-  "at": "2026-12-06T15:52:17.379Z",
-  "file": "x-img/202612061551-0-BTC.png",
-  "mode": "live"
- },
- {
   "key": "0xfc667adba8d4837586078f4fdcdc29804337ca06:ETH:SHORT",
   "text": "🦈 764 ETH ($1.1M) SHORT opened at 20x\nEntry $1,420 · Whale · 75% win rate\n📊 Track record: No. 21 on the Radar Top 100 this month, +$10.7M profit · 75% win rate (769 trades)\n#ETH #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xfc667adba8d4837586078f4fdcdc29804337ca06/?src=x_whale",
   "at": "2026-12-08T16:48:33.734Z",
@@ -95,6 +88,13 @@
   "text": "🦈 904 ETH ($1.3M) SHORT opened at 25x\nEntry $1,393 · Whale · 91% win rate\n📊 Track record: No. 2 on the Radar Top 100 this month, +$35.9M profit · 91% win rate (642 trades)\n#ETH #crypto\nSee the next whale move land on the chart, live and free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x7fdafde5cfb5465924316eced2d3715494c517d1/?src=x_whale",
   "at": "2026-12-15T15:42:07.049Z",
   "file": "x-img/202612151541-0-ETH.png",
+  "mode": "live"
+ },
+ {
+  "key": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5:ETH:LONG",
+  "text": "🐋 5000 ETH ($7.0M) LONG opened at 25x\nEntry $1,399 · Whale · 73% win rate\n📊 Track record: No. 35 on the Radar Top 100 this month, +$5.7M profit · 73% win rate (94 trades)\n#ETH #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5/?src=x_whale",
+  "at": "2026-12-16T03:41:42.967Z",
+  "file": "x-img/202612160341-0-ETH.png",
   "mode": "live"
  }
 ]
