@@ -438,7 +438,7 @@
    "p0": 44266.472,
    "amt": "954 #BTC ($43.1M)",
    "dir": "off an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "btc:5fb66bf4fef627f5844ec43645d6b3a78408220905f67b347fcb21e19b187f0c:0",
@@ -449,7 +449,7 @@
    "p0": 44647.25,
    "amt": "3,538 #BTC ($157M)",
    "dir": "onto an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "btc:ededfec121cb048c44e2763e805c23371e7e2f2d4440f3d746341b10fe0109c8:0",

@@ -1,12 +1,5 @@
 [
  {
-  "key": "0x1f250df59a777d61cb8bd043c12970f3afe4f925:BTC:SHORT",
-  "text": "🐋🐋 250 BTC ($12.7M) SHORT opened at 40x\nEntry $50,828 · Whale · 100% win rate\n📊 Track record: No. 48 on the Radar Top 100 this month, +$4.2M profit · 100% win rate (56 trades)\n#BTC #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x1f250df59a777d61cb8bd043c12970f3afe4f925/?src=x_whale",
-  "at": "2026-12-09T19:22:51.239Z",
-  "file": "x-img/202612091922-0-BTC.png",
-  "mode": "live"
- },
- {
   "key": "0x1f250df59a777d61cb8bd043c12970f3afe4f925:BTC:LONG",
   "text": "🐋🐋 500 BTC ($24.9M) LONG opened at 40x\nEntry $49,826 · Whale · 100% win rate\n📊 Track record: No. 47 on the Radar Top 100 this month, +$4.3M profit · 100% win rate (56 trades)\n#BTC #crypto\nCharts show the price. Ours also shows who moved it.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0x1f250df59a777d61cb8bd043c12970f3afe4f925/?src=x_whale",
   "at": "2026-12-09T21:01:13.027Z",
@@ -95,6 +88,13 @@
   "text": "🐋🐋 14,378 ETH ($20.0M) SHORT opened at 25x\nEntry $1,393 · Whale · 96% win rate\n📊 Track record: No. 27 on the Radar Top 100 this month, +$6.6M profit · 96% win rate (781 trades)\n#ETH #crypto\nOur free chart puts every whale move on the candle it happened.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xf517639a8872e756ac98d3c65507d2ebc25cc032/?src=x_whale",
   "at": "2026-12-17T02:46:19.113Z",
   "file": "x-img/202612170245-0-ETH.png",
+  "mode": "live"
+ },
+ {
+  "key": "0xf517639a8872e756ac98d3c65507d2ebc25cc032:BTC:LONG",
+  "text": "🐋 134 BTC ($6.1M) LONG opened at 40x\nEntry $45,866 · Whale · 96% win rate\n📊 Track record: No. 27 on the Radar Top 100 this month, +$6.3M profit · 96% win rate (782 trades)\n#BTC #crypto\nUnlimited drawings + whale moves on the candles, free.\nhttps://marketradarwhale.com/go/x/whale/en/whale/0xf517639a8872e756ac98d3c65507d2ebc25cc032/?src=x_whale",
+  "at": "2026-12-17T15:50:38.860Z",
+  "file": "x-img/202612171550-0-BTC.png",
   "mode": "live"
  }
 ]
