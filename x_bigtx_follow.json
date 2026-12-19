@@ -471,7 +471,7 @@
    "p0": 44891.899,
    "amt": "91,100,800 #USDC ($91.1M)",
    "dir": "onto an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "eth:0xe97ac1b5f926a8342e608faed7086dd106576eae8a32ac543a05ee4b5fa5ad6a:212",
@@ -482,7 +482,7 @@
    "p0": 44433.764,
    "amt": "149,971,989 #USDT ($150M)",
    "dir": "onto an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "eth:0xb1212d7b14c1e174b6d9e46d40f856e38d6d15794d694d802c282553cd8a17a8:910",
