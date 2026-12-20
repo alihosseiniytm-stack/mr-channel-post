@@ -515,7 +515,7 @@
    "p0": 47236.985,
    "amt": "1,113 #BTC ($52.5M)",
    "dir": "onto an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "eth:0x03db9dd20feb70a0a4fca3c6c26b83a742a1543b7d1fb198b61632f5e8d9b8ba:214",
@@ -565,6 +565,7 @@
   "flow:2026-12-15",
   "flow:2026-12-16",
   "flow:2026-12-18",
-  "flow:2026-12-19"
+  "flow:2026-12-19",
+  "flow:2026-12-20"
  ]
 }
