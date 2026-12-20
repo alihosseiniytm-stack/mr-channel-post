@@ -504,7 +504,7 @@
    "p0": 46920.09,
    "amt": "96,275,617 #USDC ($96.3M)",
    "dir": "between wallets",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "btc:18d40172b6d32d610cdbb5b0dd8417b6b538cb970f2e42707ebbe533329766dd:0",
