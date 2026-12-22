@@ -560,6 +560,17 @@
    "amt": "540 #BTC ($24.8M)",
    "dir": "off an exchange",
    "after": null
+  },
+  {
+   "id": "eth:0x71cac60a544eff429efd869950f35435a999023fbe523266341b225417471002:615",
+   "cc": "BTC",
+   "coin": "USDC",
+   "t": 1797897551000,
+   "at": "2026-12-22T01:44:20.704Z",
+   "p0": 44847.104,
+   "amt": "35,000,000 #USDC ($35.0M)",
+   "dir": "onto an exchange",
+   "after": null
   }
  ],
  "marks": [
