@@ -5,7 +5,7 @@ name: x-post
 # SWITCH IS ON since 2026-10-30 (owner yes 11:45Z, vizier 6). To stop: comment the cron OR set repo variable X_POST_LIVE=false.
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "6,26,46 * * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -29,6 +29,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 concurrency: x-post
 jobs:
   post:
@@ -96,3 +97,11 @@ jobs:
           X_ZERO_POST_H: ${{ vars.X_ZERO_POST_H }}
           X_ZERO_TEST: ${{ github.event.inputs.zero_test }}
         run: node x_zero_alarm.mjs
+      - name: kick static-snap if stale (>12m, GitHub mesh self-heal)
+        if: ${{ !cancelled() && vars.SNAP_KICK != 'off' && !startsWith(github.event.inputs.mode, 'drafts-') }}
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAP_KICK: ${{ vars.SNAP_KICK }}
+        run: node static-snap/kick_static_snap.mjs

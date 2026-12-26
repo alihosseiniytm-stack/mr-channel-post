@@ -4,11 +4,12 @@ name: surge-check
 # The site worker multiplies its public cache TTLs by 1 / 4 / 10 (see crypto-site-deploy/src/worker.js, surgeMul). KV is only written when the level changes.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "8,23,38,53 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: write
 
 concurrency:
   group: surge-check
@@ -43,3 +44,18 @@ jobs:
           if [ "$NEW" != "$CURL_LVL" ]; then
             curl -s -m 20 -X PUT "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/storage/kv/namespaces/$KV_NS/values/surge" -H "authorization: Bearer $CF_TOKEN" --data "$NEW" | head -c 200; echo
           fi
+      - name: checkout kick helper
+        if: ${{ !cancelled() && vars.SNAP_KICK != 'off' }}
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: static-snap/kick_static_snap.mjs
+          sparse-checkout-cone-mode: false
+      - name: kick static-snap if stale (>12m, GitHub mesh self-heal)
+        if: ${{ !cancelled() && vars.SNAP_KICK != 'off' }}
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAP_KICK: ${{ vars.SNAP_KICK }}
+        run: node static-snap/kick_static_snap.mjs

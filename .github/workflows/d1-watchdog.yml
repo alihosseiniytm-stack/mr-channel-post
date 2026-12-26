@@ -3,7 +3,7 @@ name: d1-watchdog
 # sets KV WHALE_KV d1_pause=1 (expires 00:05Z next day; Part B in the Worker honours it) + alert (GitHub Issue, + Telegram if secrets exist).
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "11,26,41,56 * * * *"
   workflow_dispatch:
     inputs:
       dry:
@@ -12,6 +12,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: write
 concurrency:
   group: d1-watchdog
   cancel-in-progress: false
@@ -58,3 +59,11 @@ jobs:
               fi
             fi
           fi
+      - name: kick static-snap if stale (>12m, GitHub mesh self-heal)
+        if: ${{ !cancelled() && vars.SNAP_KICK != 'off' }}
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAP_KICK: ${{ vars.SNAP_KICK }}
+        run: node static-snap/kick_static_snap.mjs

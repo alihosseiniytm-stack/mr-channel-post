@@ -1,10 +1,11 @@
 name: mkt-snapshot
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "14,44 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
+  actions: write
 jobs:
   snap:
     runs-on: ubuntu-latest
@@ -21,3 +22,11 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "market snapshot"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; echo "push try $i rejected, retry"; sleep $((i*7)); done; exit 1  # T10-63: other workflows push main too (race)
+      - name: kick static-snap if stale (>12m, GitHub mesh self-heal)
+        if: ${{ !cancelled() && vars.SNAP_KICK != 'off' }}
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAP_KICK: ${{ vars.SNAP_KICK }}
+        run: node static-snap/kick_static_snap.mjs

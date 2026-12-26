@@ -1,11 +1,12 @@
 name: uptime
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: read
   issues: write
+  actions: write
 concurrency:
   group: uptime
   cancel-in-progress: false
@@ -37,3 +38,11 @@ jobs:
           else
             if [ -n "$OPEN" ]; then gh issue comment "$OPEN" --body "Recovered at $(date -u +%FT%TZ). All checks pass." && gh issue close "$OPEN"; fi
           fi
+      - name: kick static-snap if stale (>12m, GitHub mesh self-heal)
+        if: ${{ !cancelled() && vars.SNAP_KICK != 'off' }}
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAP_KICK: ${{ vars.SNAP_KICK }}
+        run: node static-snap/kick_static_snap.mjs
