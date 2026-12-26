@@ -24,7 +24,7 @@
    "knownDeviations": {}
   },
   "legacy-static": {
-   "pages": 65,
+   "pages": 40,
    "css": [
     "nav.*.css",
     "skin.*.css",
@@ -42,10 +42,30 @@
      "reason": "family served with a different CSS stack than its majority (two generators/builds) - S0 baseline 2026-10-21; removed by S1 shell migration",
      "pages": 7,
      "example": "/ar/guides/"
+    },
+    "css:": {
+     "reason": "Standalone Unified App shell (Explore /explore/ and /fa/explore/, Stage 2-4): intentionally uses Explore app assets instead of website hdr1/site shell.",
+     "pages": 1,
+     "example": "/explore/"
+    },
+    "js:": {
+     "reason": "Standalone Unified App shell (Explore /explore/ and /fa/explore/, Stage 2-4): intentionally uses Explore app assets instead of website hdr1/site shell.",
+     "pages": 1,
+     "example": "/explore/"
+    },
+    "ui-shell:missing": {
+     "reason": "Standalone Unified App shell (Explore /explore/ and /fa/explore/, Stage 2-4): intentionally uses Explore app assets instead of website hdr1/site shell.",
+     "pages": 1,
+     "example": "/explore/"
+    },
+    "lang-menu:missing": {
+     "reason": "Standalone Unified App shell (Explore /explore/ and /fa/explore/, Stage 2-4): intentionally uses Explore app assets instead of website hdr1/site shell.",
+     "pages": 1,
+     "example": "/explore/"
     }
    },
-   "pagesBefore": 53,
-   "pagesReason": "2026-10-28 re-baseline (T10-35): family grew (more pages in sitemap.xml since the 10-20 baseline); css/js expectations unchanged."
+   "pagesBefore": 65,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "home-lang": {
    "pages": 6,
@@ -63,7 +83,7 @@
    "knownDeviations": {}
   },
   "article": {
-   "pages": 370,
+   "pages": 36,
    "css": [
     "guides.*.css",
     "nav.*.css",
@@ -101,11 +121,33 @@
      "reason": "page-own script by design (T41-53 price page + pricing_gate, D298, live 2026-11-19): one extra page script on top of the shell set, same pattern as bigtx/liqmap/wa - ci-reds worker 2026-11-25",
      "pages": 7,
      "example": "/en/pricing/"
+    },
+    "css:": {
+     "reason": "Standalone Unified App shell (Explore /explore/ and /fa/explore/, Stage 2-4): intentionally uses Explore app assets instead of website hdr1/site shell.",
+     "pages": 1,
+     "example": "/fa/explore/"
+    },
+    "js:": {
+     "reason": "Standalone Unified App shell (Explore /explore/ and /fa/explore/, Stage 2-4): intentionally uses Explore app assets instead of website hdr1/site shell.",
+     "pages": 1,
+     "example": "/fa/explore/"
+    },
+    "ui-shell:missing": {
+     "reason": "Standalone Unified App shell (Explore /explore/ and /fa/explore/, Stage 2-4): intentionally uses Explore app assets instead of website hdr1/site shell.",
+     "pages": 1,
+     "example": "/fa/explore/"
+    },
+    "lang-menu:missing": {
+     "reason": "Standalone Unified App shell (Explore /explore/ and /fa/explore/, Stage 2-4): intentionally uses Explore app assets instead of website hdr1/site shell.",
+     "pages": 1,
+     "example": "/fa/explore/"
     }
-   }
+   },
+   "pagesBefore": 370,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "whales-hub": {
-   "pages": 56,
+   "pages": 0,
    "css": [
     "nav.*.css",
     "skin.*.css",
@@ -134,10 +176,12 @@
      "pages": 14,
      "example": "/ar/whale/"
     }
-   }
+   },
+   "pagesBefore": 56,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "whales-coin": {
-   "pages": 28,
+   "pages": 0,
    "css": [
     "nav.*.css",
     "tokens.*.css"
@@ -149,7 +193,9 @@
    "header": true,
    "lang": true,
    "example": "/ar/whales/bnb/",
-   "knownDeviations": {}
+   "knownDeviations": {},
+   "pagesBefore": 28,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn-index": {
    "pages": 7,
@@ -167,7 +213,7 @@
    "knownDeviations": {}
   },
   "learn/best": {
-   "pages": 13,
+   "pages": 6,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -179,10 +225,12 @@
    "header": true,
    "lang": true,
    "example": "/learn/ar/best/no-kyc-exchanges",
-   "knownDeviations": {}
+   "knownDeviations": {},
+   "pagesBefore": 13,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/blog": {
-   "pages": 7,
+   "pages": 0,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -195,8 +243,8 @@
    "lang": true,
    "example": "/learn/ar/blog/",
    "knownDeviations": {},
-   "pagesBefore": 51,
-   "pagesReason": "2026-10-28 re-baseline (T10-09/T10-35): SEO phase-2 thin-page prune (10-23) took these pages out of sitemap.xml; they stay live (200) with x-robots-tag noindex,follow (checked live 10-28 13:35Z). css/js expectations unchanged."
+   "pagesBefore": 7,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/brokers": {
    "pages": 0,
@@ -216,7 +264,7 @@
    "pagesReason": "2026-10-28 re-baseline (T10-09/T10-35): SEO phase-2 thin-page prune (10-23) took these pages out of sitemap.xml; they stay live (200) with x-robots-tag noindex,follow (checked live 10-28 13:35Z). css/js expectations unchanged."
   },
   "learn/coins": {
-   "pages": 7,
+   "pages": 0,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -229,8 +277,8 @@
    "lang": true,
    "example": "/learn/ar/coins/",
    "knownDeviations": {},
-   "pagesBefore": 1408,
-   "pagesReason": "2026-10-28 re-baseline (T10-09/T10-35): SEO phase-2 thin-page prune (10-23) took these pages out of sitemap.xml; they stay live (200) with x-robots-tag noindex,follow (checked live 10-28 13:35Z). css/js expectations unchanged."
+   "pagesBefore": 7,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/countries": {
    "pages": 13,
@@ -267,7 +315,7 @@
    "pagesReason": "2026-10-28 re-baseline (T10-09/T10-35): SEO phase-2 thin-page prune (10-23) took these pages out of sitemap.xml; they stay live (200) with x-robots-tag noindex,follow (checked live 10-28 13:35Z). css/js expectations unchanged."
   },
   "learn/faq": {
-   "pages": 7,
+   "pages": 0,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -279,10 +327,12 @@
    "header": true,
    "lang": true,
    "example": "/learn/ar/faq",
-   "knownDeviations": {}
+   "knownDeviations": {},
+   "pagesBefore": 7,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/glossary": {
-   "pages": 7,
+   "pages": 0,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -294,10 +344,12 @@
    "header": true,
    "lang": true,
    "example": "/learn/ar/glossary",
-   "knownDeviations": {}
+   "knownDeviations": {},
+   "pagesBefore": 7,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/pump-fun-whales": {
-   "pages": 7,
+   "pages": 0,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -309,10 +361,12 @@
    "header": true,
    "lang": true,
    "example": "/learn/ar/pump-fun-whales",
-   "knownDeviations": {}
+   "knownDeviations": {},
+   "pagesBefore": 7,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/rankings": {
-   "pages": 7,
+   "pages": 0,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -324,10 +378,12 @@
    "header": true,
    "lang": true,
    "example": "/learn/ar/rankings",
-   "knownDeviations": {}
+   "knownDeviations": {},
+   "pagesBefore": 7,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/stocks": {
-   "pages": 7,
+   "pages": 0,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -340,8 +396,8 @@
    "lang": true,
    "example": "/learn/ar/stocks/",
    "knownDeviations": {},
-   "pagesBefore": 252,
-   "pagesReason": "2026-10-28 re-baseline (T10-09/T10-35): SEO phase-2 thin-page prune (10-23) took these pages out of sitemap.xml; they stay live (200) with x-robots-tag noindex,follow (checked live 10-28 13:35Z). css/js expectations unchanged."
+   "pagesBefore": 7,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/terms": {
    "pages": 0,
@@ -367,7 +423,7 @@
    "pagesReason": "2026-10-28 re-baseline (T10-09/T10-35): SEO phase-2 thin-page prune (10-23) took these pages out of sitemap.xml; they stay live (200) with x-robots-tag noindex,follow (checked live 10-28 13:35Z). css/js expectations unchanged."
   },
   "learn/whale-bot": {
-   "pages": 7,
+   "pages": 0,
    "css": [
     "site.*.css",
     "skin.*.css"
@@ -379,7 +435,9 @@
    "header": true,
    "lang": true,
    "example": "/learn/ar/whale-bot",
-   "knownDeviations": {}
+   "knownDeviations": {},
+   "pagesBefore": 7,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "learn/today": {
    "pages": 0,
@@ -429,7 +487,7 @@
    "knownDeviations": {}
   },
   "trade": {
-   "pages": 42,
+   "pages": 0,
    "css": [
     "nav.*.css",
     "skin.*.css",
@@ -442,7 +500,9 @@
    "header": true,
    "lang": true,
    "example": "/trade/ar/aster/",
-   "knownDeviations": {}
+   "knownDeviations": {},
+   "pagesBefore": 42,
+   "pagesReason": "2026-12-26 Stage 3.1 sitemap cleanup (D387/T41-73): programmatic thin pages removed from sitemap.xml (kept live with X-Robots-Tag: noindex, nofollow). css/js expectations unchanged."
   },
   "chart-app": {
    "pages": 7,
@@ -457,5 +517,5 @@
    "knownDeviations": {}
   }
  },
- "pagesRebaselined": "2026-10-28"
+ "pagesRebaselined": "2026-12-26"
 }
