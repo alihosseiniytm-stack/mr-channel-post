@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "id": "btc:f1503c154b6ef843f1c811d7605686fb3a92632f591aa0f2312cd7311a1dcecf:0",
-   "cc": "BTC",
-   "coin": "BTC",
-   "t": 1795670376000,
-   "at": "2026-11-26T07:01:05.939Z",
-   "p0": 60532.005,
-   "amt": "400 #BTC ($24.4M)",
-   "dir": "onto an exchange",
-   "after": "2026-11-27T08:41:59.240Z"
-  },
-  {
    "id": "btc:da7c2068a3b9cad71f38f6d67a94ab5db5ebd31b7cfa82a32068d76cff9463c8:0",
    "cc": "BTC",
    "coin": "BTC",
@@ -657,6 +646,17 @@
    "at": "2026-12-26T07:57:57.980Z",
    "p0": 49158.36,
    "amt": "806 #BTC ($39.5M)",
+   "dir": "onto an exchange",
+   "after": null
+  },
+  {
+   "id": "eth:0x41cdc55f821bab44068da6ba579d9109a0191718dbdd366526ed2884ba374475:146",
+   "cc": "BTC",
+   "coin": "USDC",
+   "t": 1798329995000,
+   "at": "2026-12-27T01:57:46.253Z",
+   "p0": 49249.822,
+   "amt": "32,931,928 #USDC ($32.9M)",
    "dir": "onto an exchange",
    "after": null
   }
