@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "id": "eth:0x2b28ff57e0ba88ddea22fc699dfd032e9ada0b01c9a99cef0fa71f7936b9191f:106",
-   "cc": "BTC",
-   "coin": "USDC",
-   "t": 1796000747000,
-   "at": "2026-11-30T02:11:58.053Z",
-   "p0": 59864.707,
-   "amt": "50,000,000 #USDC ($50.0M)",
-   "dir": "onto an exchange",
-   "after": "2026-12-01T07:03:11.696Z"
-  },
-  {
    "id": "eth:0x570a623dd3dd8c45044fa1db187c4f0f07a639d150724b81b2e54b877e0115dd:7",
    "cc": "BTC",
    "coin": "USDT",
@@ -658,6 +647,17 @@
    "p0": 48841.685,
    "amt": "40,000,000 #USDC ($40.0M)",
    "dir": "onto an exchange",
+   "after": null
+  },
+  {
+   "id": "eth:0x1d2f4e9c7c55d41acd5d2bf02ab658e4ab9a92542e5f175e6b0ea22da14c2840:620",
+   "cc": "BTC",
+   "coin": "USDC",
+   "t": 1798554491000,
+   "at": "2026-12-29T14:59:47.159Z",
+   "p0": 48377.708,
+   "amt": "50,000,000 #USDC ($50.0M)",
+   "dir": "off an exchange",
    "after": null
   }
  ],
