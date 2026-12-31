@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "id": "sol:629yCa4uzmWcrnon1n8jJ9qug48EVTw6uGpc5oq7VeTR2DFwa7zHytKyKQjAP7uWNN7eTQ13rXDQPg2xH1HcKfMZ:1",
-   "cc": "BTC",
-   "coin": "USDT",
-   "t": 1796196740000,
-   "at": "2026-12-02T09:11:26.686Z",
-   "p0": 59888.861,
-   "amt": "50,000,000 #USDT ($50.0M)",
-   "dir": "between wallets",
-   "after": "expired"
-  },
-  {
    "id": "btc:ee68dd91032925268dd69a5ab78ff4ec0dca76f9821f96dbb2a42ca10ed32fd3:0",
    "cc": "BTC",
    "coin": "BTC",
@@ -658,6 +647,17 @@
    "p0": 50882.501,
    "amt": "76,300,000 #USDC ($76.3M)",
    "dir": "onto an exchange",
+   "after": null
+  },
+  {
+   "id": "eth:0x353f5083d79371230d87f8f94b93cc1c15df7f1c92afe646b13ec71010e28926:n",
+   "cc": "ETH",
+   "coin": "ETH",
+   "t": 1798701551000,
+   "at": "2026-12-31T07:29:18.335Z",
+   "p0": 1642.6529,
+   "amt": "42,000 #ETH ($69.0M)",
+   "dir": "between wallets",
    "after": null
   }
  ],
