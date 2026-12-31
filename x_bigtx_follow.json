@@ -636,7 +636,7 @@
    "p0": 48699.537,
    "amt": "25,000,000 #USDC ($25.0M)",
    "dir": "between wallets",
-   "after": null
+   "after": "2026-12-31T15:49:07.756Z"
   },
   {
    "id": "eth:0xb205e98d2971025cbd811f15207cf416504f226b87743ace27be10d520388eee:105",
