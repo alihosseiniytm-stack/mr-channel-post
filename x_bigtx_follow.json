@@ -647,7 +647,7 @@
    "p0": 49422.023,
    "amt": "40,800,000 #USDC ($40.8M)",
    "dir": "onto an exchange",
-   "after": null
+   "after": "expired"
   },
   {
    "id": "btc:8927f0ddd85b79aeb6486b63e707050c1e28fc4747d5ca8cfaf147809db64271:0",
